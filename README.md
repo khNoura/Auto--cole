@@ -1,1 +1,1 @@
-# Auto--cole
+# Auto-Ecole
